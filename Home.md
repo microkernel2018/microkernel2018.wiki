@@ -2,7 +2,7 @@ Welcome to the microkernel2018 wiki!
 
 # Languages
 
-We will develop it for ARM and x64 as a multiboot elf. Using GNU assembly and C.
+We will develop it for ARM and x64 as a multiboot elf. Using GNU assembly and C. Make as the build tool.
 
 # Recommended Reading
 
