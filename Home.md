@@ -2,7 +2,7 @@ Welcome to the microkernel2018 wiki!
 
 # Languages
 
-We will develop it for x64. Using GNU assembly and C.
+We will develop it for x64 as a multiboot elf. Using GNU assembly and C.
 
 # Recommended Reading
 
