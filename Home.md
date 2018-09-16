@@ -6,8 +6,9 @@ We will develop it for ARM and x64 as a multiboot elf. Using GNU assembly and C.
 
 # Recommended Reading
 
-* https://wiki.osdev.org/Expanded_Main_Page
-* Operating Systems: Design and Implementation - Textbook by Albert S. Woodhull and Andrew S. Tanenbaum
+* [GRUB Multiboot specification](https://www.gnu.org/software/grub/manual/multiboot/multiboot.html)
+* [osdev wiki](https://wiki.osdev.org/Expanded_Main_Page)
+* **Book** Operating Systems: Design and Implementation - Textbook by Albert S. Woodhull and Andrew S. Tanenbaum
 
 ## intel assembly
 
