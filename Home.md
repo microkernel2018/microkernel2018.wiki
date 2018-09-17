@@ -13,7 +13,7 @@ We will develop it for ARM and x64 as a multiboot elf. Using GNU assembly and C.
 
 ## intel assembly
 
-* http://www.intel.co.uk/content/www/uk/en/architecture-and-technology/64-ia-32-architectures-software-developer-vol-1-manual.html
+* https://software.intel.com/en-us/articles/intel-sdm
 
 ## arm assembly
 
