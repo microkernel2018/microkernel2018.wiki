@@ -19,6 +19,7 @@ We will develop it for ARM and x64 as a multiboot elf. Using GNU assembly and C.
 ## intel assembly
 
 * https://software.intel.com/en-us/articles/intel-sdm
+* https://developer.amd.com/resources/developer-guides-manuals/ AMD64 Architecture
 
 ## arm assembly
 
