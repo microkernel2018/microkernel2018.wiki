@@ -12,9 +12,10 @@ We will develop it for ARM and x64 as a multiboot elf. Using GNU assembly and C.
 
 # Documentation
 
-## Grub
+## Grub and UEFI
 
 * [GRUB Multiboot specification](https://www.gnu.org/software/grub/manual/multiboot/multiboot.html)
+* http://www.uefi.org/specifications
 
 ## intel assembly
 
