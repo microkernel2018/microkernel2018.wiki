@@ -25,3 +25,4 @@ We will develop it for ARM and x64 as a multiboot elf. Using GNU assembly and C.
 ## arm assembly
 
 * http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0489i/Cihedhif.html
+* http://bob.cs.sonoma.edu/IntroCompOrg-RPi/chp-intro.html
