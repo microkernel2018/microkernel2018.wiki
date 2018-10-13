@@ -4,6 +4,10 @@ Welcome to the microkernel2018 wiki!
 
 We will develop it for ARM and x64 as a multiboot elf. Using GNU assembly and C. Make as the build tool. All the code will be under the MIT free software license.
 
+# Commit Policy
+
+The commit history of master should be "perfect" in the sense that each commit passes all functionality tests and conform to code style. Partial work can be pushed to a temporary branch for collaboration. The reason for this is that it ensures each commit advances the project forwards and does not create technical debt.
+
 # Recommended Reading
 
 * [osdev wiki](https://wiki.osdev.org/Expanded_Main_Page)
