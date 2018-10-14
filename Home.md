@@ -2,7 +2,7 @@ Welcome to the microkernel2018 wiki!
 
 # Goal
 
-The goal of this project is to implement a microkernel. This means that the majority of the operating system would be running as userspace processes which operate by passing messages through the kernel. We would like to have a filesystem and shell to test things out in the OS.
+The goal of this project is to implement a microkernel. This means that the majority of the operating system would be running as userspace processes which operate by passing messages through the kernel. We would like to have an init system, a filesystem and a shell to test things out in the OS.
 
 # Languages
 
