@@ -13,6 +13,7 @@ We will develop it for ARM and x64 as a multiboot elf. Using GNU assembly and C.
 * [osdev wiki](https://wiki.osdev.org/Expanded_Main_Page)
 * **Book** Operating Systems: Design and Implementation - Textbook by Albert S. Woodhull and Andrew S. Tanenbaum
 * [xv6 book](https://pdos.csail.mit.edu/6.828/2017/xv6/book-rev10.pdf)
+* [ciro's paging tutorial](http://www.cirosantilli.com/x86-paging/)
 
 # Documentation
 
